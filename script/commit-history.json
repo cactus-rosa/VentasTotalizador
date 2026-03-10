@@ -1,0 +1,819 @@
+[
+  {
+    "sha": "758a22a743515decd2218cc106a4d519ba36eac3",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-08T23:16:53.000Z",
+      "message": "fix: venta.test.js",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/758a22a743515decd2218cc106a4d519ba36eac3"
+    },
+    "stats": {
+      "total": 27326,
+      "additions": 4347,
+      "deletions": 22979,
+      "date": "2026-03-08"
+    },
+    "coverage": 14.29,
+    "test_count": 2,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "f79923973d69e17f60db7a92d2d099aa39ab2313",
+    "author": "Sarah Cazorla",
+    "commit": {
+      "date": "2026-03-09T05:32:21.000Z",
+      "message": "feat: Mostrar el porcentaje de impuesto que tiene ese estado",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/f79923973d69e17f60db7a92d2d099aa39ab2313"
+    },
+    "stats": {
+      "total": 23,
+      "additions": 22,
+      "deletions": 1,
+      "date": "2026-03-09"
+    },
+    "coverage": 85.71,
+    "test_count": 7,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "67617a0e9b0255b62d94dbdebebc55ea4eb8c7dd",
+    "author": "Sarah Cazorla",
+    "commit": {
+      "date": "2026-03-09T05:40:09.000Z",
+      "message": "feat: calcular impuesto",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/67617a0e9b0255b62d94dbdebebc55ea4eb8c7dd"
+    },
+    "stats": {
+      "total": 28,
+      "additions": 27,
+      "deletions": 1,
+      "date": "2026-03-09"
+    },
+    "coverage": 88.24,
+    "test_count": 12,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "4f63674129d86897cdc65d24bf765efc0ec9c297",
+    "author": "Sarah Cazorla",
+    "commit": {
+      "date": "2026-03-09T05:48:56.000Z",
+      "message": "Mostrar el precio total con el valor del impuesto según el precio neto y el porcentaje de CA",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/4f63674129d86897cdc65d24bf765efc0ec9c297"
+    },
+    "stats": {
+      "total": 12,
+      "additions": 11,
+      "deletions": 1,
+      "date": "2026-03-09"
+    },
+    "coverage": 88.89,
+    "test_count": 13,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "5f7baf4c5a70caf5b961066fa7779bc8785daec1",
+    "author": "Sarah Cazorla",
+    "commit": {
+      "date": "2026-03-09T05:50:47.000Z",
+      "message": "Mostrar el precio total con el valor del impuesto según el precio neto y el porcentaje de AL",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/5f7baf4c5a70caf5b961066fa7779bc8785daec1"
+    },
+    "stats": {
+      "total": 4,
+      "additions": 4,
+      "deletions": 0,
+      "date": "2026-03-09"
+    },
+    "coverage": 88.89,
+    "test_count": 14,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "b5582cfcb11385daa7d303fc8f1624b46999145f",
+    "author": "Sarah Cazorla",
+    "commit": {
+      "date": "2026-03-09T05:51:42.000Z",
+      "message": "Mostrar el precio total con el valor del impuesto según el precio neto y el porcentaje de UT",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/b5582cfcb11385daa7d303fc8f1624b46999145f"
+    },
+    "stats": {
+      "total": 6,
+      "additions": 5,
+      "deletions": 1,
+      "date": "2026-03-09"
+    },
+    "coverage": 88.89,
+    "test_count": 15,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "75a0e1b59506465ffcc826f354ba8a05a3789e1d",
+    "author": "Sarah Cazorla",
+    "commit": {
+      "date": "2026-03-09T05:52:33.000Z",
+      "message": "Mostrar el precio total con el valor del impuesto según el precio neto y el porcentaje de NV",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/75a0e1b59506465ffcc826f354ba8a05a3789e1d"
+    },
+    "stats": {
+      "total": 3,
+      "additions": 3,
+      "deletions": 0,
+      "date": "2026-03-09"
+    },
+    "coverage": 88.89,
+    "test_count": 16,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "3efc10f879b80f5ce3cb8e7684b1ca992b488fbd",
+    "author": "Sarah Cazorla",
+    "commit": {
+      "date": "2026-03-09T05:53:13.000Z",
+      "message": "Mostrar el precio total con el valor del impuesto según el precio neto y el porcentaje de TX",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/3efc10f879b80f5ce3cb8e7684b1ca992b488fbd"
+    },
+    "stats": {
+      "total": 4,
+      "additions": 4,
+      "deletions": 0,
+      "date": "2026-03-09"
+    },
+    "coverage": 88.89,
+    "test_count": 17,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "03ccd2f281b15a88a9a3d94aedd596f325b60ceb",
+    "author": "Sarah Cazorla",
+    "commit": {
+      "date": "2026-03-09T15:12:53.000Z",
+      "message": "feat: agregar presenter",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/03ccd2f281b15a88a9a3d94aedd596f325b60ceb"
+    },
+    "stats": {
+      "total": 14882,
+      "additions": 11985,
+      "deletions": 2897,
+      "date": "2026-03-09"
+    },
+    "coverage": 88.89,
+    "test_count": 17,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "6b2aae225ff2d696eeb019ca29232d7a539544cc",
+    "author": "Sarah Cazorla",
+    "commit": {
+      "date": "2026-03-09T15:52:00.000Z",
+      "message": "feat: Mostrar el precio total con el Porcentaje de descuento que corresponde a 1000",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/6b2aae225ff2d696eeb019ca29232d7a539544cc"
+    },
+    "stats": {
+      "total": 20,
+      "additions": 16,
+      "deletions": 4,
+      "date": "2026-03-09"
+    },
+    "coverage": 90,
+    "test_count": 18,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "45b5d758aaa88375045f34b32b17df763c00f88c",
+    "author": "Sarah Cazorla",
+    "commit": {
+      "date": "2026-03-09T16:09:29.000Z",
+      "message": "feat: Mostrar el precio total con el Porcentaje de descuento que corresponde a 3000",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/45b5d758aaa88375045f34b32b17df763c00f88c"
+    },
+    "stats": {
+      "total": 26,
+      "additions": 22,
+      "deletions": 4,
+      "date": "2026-03-09"
+    },
+    "coverage": 91.67,
+    "test_count": 20,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "4d8b991dc52ca194973f2f2b8ae817df24fa9f93",
+    "author": "Sarah Cazorla",
+    "commit": {
+      "date": "2026-03-09T16:12:08.000Z",
+      "message": "feat: Mostrar el precio total con el Porcentaje de descuento que corresponde a 7000",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/4d8b991dc52ca194973f2f2b8ae817df24fa9f93"
+    },
+    "stats": {
+      "total": 6,
+      "additions": 6,
+      "deletions": 0,
+      "date": "2026-03-09"
+    },
+    "coverage": 92.31,
+    "test_count": 21,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "4b6ae5dbb10e07fb372613a7746b3b2946737033",
+    "author": "Sarah Cazorla",
+    "commit": {
+      "date": "2026-03-09T16:17:07.000Z",
+      "message": "feat: Mostrar el precio total con el Porcentaje de descuento que corresponde a 10000",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/4b6ae5dbb10e07fb372613a7746b3b2946737033"
+    },
+    "stats": {
+      "total": 6,
+      "additions": 6,
+      "deletions": 0,
+      "date": "2026-03-09"
+    },
+    "coverage": 92.86,
+    "test_count": 22,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "bc69709876743abbb18c338b04d92fdd361acf1c",
+    "author": "Sarah Cazorla",
+    "commit": {
+      "date": "2026-03-09T16:20:36.000Z",
+      "message": "feat: Mostrar el precio total con el Porcentaje de descuento que corresponde a 30000",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/bc69709876743abbb18c338b04d92fdd361acf1c"
+    },
+    "stats": {
+      "total": 6,
+      "additions": 6,
+      "deletions": 0,
+      "date": "2026-03-09"
+    },
+    "coverage": 93.33,
+    "test_count": 23,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "638a556627ced343c21a4440cd6ec4a9ead3c7ce",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T00:38:55.000Z",
+      "message": "feat: selector en lista de estados",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/638a556627ced343c21a4440cd6ec4a9ead3c7ce"
+    },
+    "stats": {
+      "total": 12,
+      "additions": 9,
+      "deletions": 3,
+      "date": "2026-03-10"
+    },
+    "coverage": 93.33,
+    "test_count": 23,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "ab9e386bcc851026dd81f75d5ca1c053e6fadf86",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T00:42:53.000Z",
+      "message": "style: mejora de lista de estados",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/ab9e386bcc851026dd81f75d5ca1c053e6fadf86"
+    },
+    "stats": {
+      "total": 3,
+      "additions": 2,
+      "deletions": 1,
+      "date": "2026-03-10"
+    },
+    "coverage": 93.33,
+    "test_count": 23,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "5eb3ed70d85368d50c6d0e35d75e11b96cf5fa65",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T01:04:06.000Z",
+      "message": "feat: Mostrar impuesto para bebidas alcoholicas",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/5eb3ed70d85368d50c6d0e35d75e11b96cf5fa65"
+    },
+    "stats": {
+      "total": 34,
+      "additions": 32,
+      "deletions": 2,
+      "date": "2026-03-10"
+    },
+    "coverage": 70.45,
+    "test_count": 24,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "bac12394c21700c9c573ccff0538be91361ca478",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T01:08:09.000Z",
+      "message": "feat: Mostrar impuesto para alimentos",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/bac12394c21700c9c573ccff0538be91361ca478"
+    },
+    "stats": {
+      "total": 5,
+      "additions": 4,
+      "deletions": 1,
+      "date": "2026-03-10"
+    },
+    "coverage": 72.73,
+    "test_count": 25,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "2dc909a8017ee9c97c0e0bff778b2711ca41ab84",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T01:09:35.000Z",
+      "message": "feat: Mostrar impuesto para material de escritorio",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/2dc909a8017ee9c97c0e0bff778b2711ca41ab84"
+    },
+    "stats": {
+      "total": 3,
+      "additions": 3,
+      "deletions": 0,
+      "date": "2026-03-10"
+    },
+    "coverage": 77.27,
+    "test_count": 26,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "fa1fca437991b5f00e1bcdb9a229767bac178eaf",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T01:10:48.000Z",
+      "message": "feat: Mostrar impuesto para muebles",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/fa1fca437991b5f00e1bcdb9a229767bac178eaf"
+    },
+    "stats": {
+      "total": 3,
+      "additions": 3,
+      "deletions": 0,
+      "date": "2026-03-10"
+    },
+    "coverage": 81.82,
+    "test_count": 27,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "2562fb6387bc3a1b96fa82394684a88db421d80a",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T01:12:00.000Z",
+      "message": "feat: Mostrar impuesto para electronicos",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/2562fb6387bc3a1b96fa82394684a88db421d80a"
+    },
+    "stats": {
+      "total": 3,
+      "additions": 3,
+      "deletions": 0,
+      "date": "2026-03-10"
+    },
+    "coverage": 86.36,
+    "test_count": 28,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "fad83fce846cbadf7d9cd4996678e59500694d3b",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T01:13:17.000Z",
+      "message": "feat: Mostrar impuesto para vestimenta",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/fad83fce846cbadf7d9cd4996678e59500694d3b"
+    },
+    "stats": {
+      "total": 3,
+      "additions": 3,
+      "deletions": 0,
+      "date": "2026-03-10"
+    },
+    "coverage": 90.91,
+    "test_count": 29,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "181f1f9f65d3b017f1cffd1881dfb666eb8c36e3",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T01:14:32.000Z",
+      "message": "feat: Mostrar impuesto para varios",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/181f1f9f65d3b017f1cffd1881dfb666eb8c36e3"
+    },
+    "stats": {
+      "total": 3,
+      "additions": 3,
+      "deletions": 0,
+      "date": "2026-03-10"
+    },
+    "coverage": 95.45,
+    "test_count": 30,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "13df9927c6ba57b4ca7f7b0c09d009dc55fb0756",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T01:23:38.000Z",
+      "message": "feat: Mostrar costo de envio 0-10",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/13df9927c6ba57b4ca7f7b0c09d009dc55fb0756"
+    },
+    "stats": {
+      "total": 32,
+      "additions": 30,
+      "deletions": 2,
+      "date": "2026-03-10"
+    },
+    "coverage": 75.86,
+    "test_count": 31,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "42be52e0e03487fa06dac28b947c4cbc9ab76b48",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T01:25:52.000Z",
+      "message": "feat: Mostrar costo de envio 11-20",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/42be52e0e03487fa06dac28b947c4cbc9ab76b48"
+    },
+    "stats": {
+      "total": 3,
+      "additions": 3,
+      "deletions": 0,
+      "date": "2026-03-10"
+    },
+    "coverage": 79.31,
+    "test_count": 32,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "09219f188aee150f97c3207f497ee5c837ac0bb6",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T01:27:12.000Z",
+      "message": "feat: Mostrar costo de envio 21-40",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/09219f188aee150f97c3207f497ee5c837ac0bb6"
+    },
+    "stats": {
+      "total": 3,
+      "additions": 3,
+      "deletions": 0,
+      "date": "2026-03-10"
+    },
+    "coverage": 82.76,
+    "test_count": 33,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "69439548b92383d7d05b29439f9b6d88ea6a19e7",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T01:28:28.000Z",
+      "message": "feat: Mostrar costo de envio 41-80",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/69439548b92383d7d05b29439f9b6d88ea6a19e7"
+    },
+    "stats": {
+      "total": 3,
+      "additions": 3,
+      "deletions": 0,
+      "date": "2026-03-10"
+    },
+    "coverage": 86.21,
+    "test_count": 34,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "01496cd59a196f7abac51f50b398420fa7921d87",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T01:29:33.000Z",
+      "message": "feat: Mostrar costo de envio 81-100",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/01496cd59a196f7abac51f50b398420fa7921d87"
+    },
+    "stats": {
+      "total": 3,
+      "additions": 3,
+      "deletions": 0,
+      "date": "2026-03-10"
+    },
+    "coverage": 89.66,
+    "test_count": 35,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "bc4b1190e9841d6fb7ae1eb4ce37f3183da0f586",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T01:30:20.000Z",
+      "message": "feat: Mostrar costo de envio 101-200",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/bc4b1190e9841d6fb7ae1eb4ce37f3183da0f586"
+    },
+    "stats": {
+      "total": 3,
+      "additions": 3,
+      "deletions": 0,
+      "date": "2026-03-10"
+    },
+    "coverage": 93.1,
+    "test_count": 36,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "6f7dd0dc65b2ce705b040db74a489a605c2b0ade",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T01:31:13.000Z",
+      "message": "feat: Mostrar costo de envio >200",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/6f7dd0dc65b2ce705b040db74a489a605c2b0ade"
+    },
+    "stats": {
+      "total": 3,
+      "additions": 3,
+      "deletions": 0,
+      "date": "2026-03-10"
+    },
+    "coverage": 96.55,
+    "test_count": 37,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "436de4c9f99b5d7061d3fe007c870a2eb2372800",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T04:14:19.000Z",
+      "message": "feat: Mostrar funcion impuesto por categoria",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/436de4c9f99b5d7061d3fe007c870a2eb2372800"
+    },
+    "stats": {
+      "total": 81,
+      "additions": 74,
+      "deletions": 7,
+      "date": "2026-03-10"
+    },
+    "coverage": 75.34,
+    "test_count": 37,
+    "failed_tests": 2,
+    "conclusion": "failure"
+  },
+  {
+    "sha": "7cd29c4df451861151524480e49b6400387811c5",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T05:38:49.000Z",
+      "message": "feat: Mostrar funcion costo de envio",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/7cd29c4df451861151524480e49b6400387811c5"
+    },
+    "stats": {
+      "total": 149,
+      "additions": 91,
+      "deletions": 58,
+      "date": "2026-03-10"
+    },
+    "coverage": 72,
+    "test_count": 37,
+    "failed_tests": 7,
+    "conclusion": "failure"
+  },
+  {
+    "sha": "df28d2524a8d5fc819b7ce08a89f4a661bc68388",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T05:42:38.000Z",
+      "message": "refac: ventasPresenter",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/df28d2524a8d5fc819b7ce08a89f4a661bc68388"
+    },
+    "stats": {
+      "total": 32,
+      "additions": 19,
+      "deletions": 13,
+      "date": "2026-03-10"
+    },
+    "coverage": 72,
+    "test_count": 37,
+    "failed_tests": 7,
+    "conclusion": "failure"
+  },
+  {
+    "sha": "12d14dca44f9b8eb4e4bd94e2fcc34ff04c697d1",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T06:00:40.000Z",
+      "message": "feat: mostrar descuento por cliente normal",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/12d14dca44f9b8eb4e4bd94e2fcc34ff04c697d1"
+    },
+    "stats": {
+      "total": 28,
+      "additions": 20,
+      "deletions": 8,
+      "date": "2026-03-10"
+    },
+    "coverage": 69.88,
+    "test_count": 38,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "64f16aacf3bfa41200cd055eab3db7d8ade43cfc",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T06:02:37.000Z",
+      "message": "feat: mostrar descuento por cliente recurrente",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/64f16aacf3bfa41200cd055eab3db7d8ade43cfc"
+    },
+    "stats": {
+      "total": 3,
+      "additions": 3,
+      "deletions": 0,
+      "date": "2026-03-10"
+    },
+    "coverage": 72.29,
+    "test_count": 39,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "3067abe437a81b769e014464888bf40fb35e0ac3",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T06:04:30.000Z",
+      "message": "feat: mostrar descuento por cliente antiguo recurrente",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/3067abe437a81b769e014464888bf40fb35e0ac3"
+    },
+    "stats": {
+      "total": 3,
+      "additions": 3,
+      "deletions": 0,
+      "date": "2026-03-10"
+    },
+    "coverage": 74.7,
+    "test_count": 40,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "8f9bdb40d76f65b8ac06ab589eadbeb19fa93fde",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T06:05:49.000Z",
+      "message": "feat: mostrar descuento por cliente especial",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/8f9bdb40d76f65b8ac06ab589eadbeb19fa93fde"
+    },
+    "stats": {
+      "total": 3,
+      "additions": 3,
+      "deletions": 0,
+      "date": "2026-03-10"
+    },
+    "coverage": 77.11,
+    "test_count": 41,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "26054c57f59b803ae5b76d71da0164efaa01edd6",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T06:23:36.000Z",
+      "message": "feat: mostrar descuentos por tipo de cliente",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/26054c57f59b803ae5b76d71da0164efaa01edd6"
+    },
+    "stats": {
+      "total": 30,
+      "additions": 27,
+      "deletions": 3,
+      "date": "2026-03-10"
+    },
+    "coverage": 75.29,
+    "test_count": 41,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "0afc4d558338c101c29e3f63fdd8684ef6df2588",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T06:42:58.000Z",
+      "message": "feat: mostrar descuentos especial cliente especial",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/0afc4d558338c101c29e3f63fdd8684ef6df2588"
+    },
+    "stats": {
+      "total": 24,
+      "additions": 22,
+      "deletions": 2,
+      "date": "2026-03-10"
+    },
+    "coverage": 75.56,
+    "test_count": 43,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "2977c25cbde113e6f93226410a30673d80e9ca72",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T07:20:50.000Z",
+      "message": "fix: arreglar el evento de boton final",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/2977c25cbde113e6f93226410a30673d80e9ca72"
+    },
+    "stats": {
+      "total": 27,
+      "additions": 21,
+      "deletions": 6,
+      "date": "2026-03-10"
+    },
+    "coverage": 75,
+    "test_count": 45,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "736d541b82bf48278561f376d057908f713f6935",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T07:23:10.000Z",
+      "message": "refac: funcion Procesar venta completa",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/736d541b82bf48278561f376d057908f713f6935"
+    },
+    "stats": {
+      "total": 56,
+      "additions": 31,
+      "deletions": 25,
+      "date": "2026-03-10"
+    },
+    "coverage": 73.4,
+    "test_count": 45,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "e4f72f26c9b3b295bf5135741743b500d467e4d6",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T07:25:24.000Z",
+      "message": "refac: evento boton final",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/e4f72f26c9b3b295bf5135741743b500d467e4d6"
+    },
+    "stats": {
+      "total": 19,
+      "additions": 11,
+      "deletions": 8,
+      "date": "2026-03-10"
+    },
+    "coverage": 73.4,
+    "test_count": 45,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Valeria Gutierrez",
+    "commit": {
+      "date": "2026-03-10T07:35:04.000Z",
+      "message": "style: boton limpiar y mostrar datos",
+      "url": "https://github.com/ValeGutierrezD/venta-totalizador/commit/HEAD"
+    },
+    "stats": {
+      "total": 32,
+      "additions": 25,
+      "deletions": 7,
+      "date": "2026-03-10"
+    },
+    "coverage": 73.4,
+    "test_count": 45,
+    "failed_tests": 0,
+    "conclusion": "success"
+  }
+]

@@ -1,0 +1,740 @@
+[
+  {
+    "numPassedTests": 1,
+    "failedTests": 1,
+    "numTotalTests": 2,
+    "timestamp": 1773011598010,
+    "success": false,
+    "testId": 0
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 1,
+    "numTotalTests": 2,
+    "timestamp": 1773011623422,
+    "success": false,
+    "testId": 0
+  },
+  {
+    "numPassedTests": 2,
+    "failedTests": 0,
+    "numTotalTests": 2,
+    "timestamp": 1773011761057,
+    "success": true,
+    "testId": 0
+  },
+  {
+    "commitId": "758a22a743515decd2218cc106a4d519ba36eac3",
+    "commitName": "fix: venta.test.js",
+    "commitTimestamp": 1773011815226,
+    "testId": 0
+  },
+  {
+    "numPassedTests": 2,
+    "failedTests": 0,
+    "numTotalTests": 2,
+    "timestamp": 1773032580537,
+    "success": true,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 2,
+    "failedTests": 0,
+    "numTotalTests": 2,
+    "timestamp": 1773033920383,
+    "success": true,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 2,
+    "failedTests": 5,
+    "numTotalTests": 7,
+    "timestamp": 1773033991874,
+    "success": false,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 2,
+    "failedTests": 5,
+    "numTotalTests": 7,
+    "timestamp": 1773034108851,
+    "success": false,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 7,
+    "failedTests": 0,
+    "numTotalTests": 7,
+    "timestamp": 1773034225837,
+    "success": true,
+    "testId": 1
+  },
+  {
+    "commitId": "f79923973d69e17f60db7a92d2d099aa39ab2313",
+    "commitName": "feat: Mostrar el porcentaje de impuesto que tiene ese estado",
+    "commitTimestamp": 1773034343406,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 12,
+    "failedTests": 0,
+    "numTotalTests": 12,
+    "timestamp": 1773034596857,
+    "success": true,
+    "testId": 2
+  },
+  {
+    "commitId": "67617a0e9b0255b62d94dbdebebc55ea4eb8c7dd",
+    "commitName": "feat: calcular impuesto",
+    "commitTimestamp": 1773034811421,
+    "testId": 2
+  },
+  {
+    "numPassedTests": 12,
+    "failedTests": 0,
+    "numTotalTests": 12,
+    "timestamp": 1773035254291,
+    "success": true,
+    "testId": 3
+  },
+  {
+    "commitId": "4f63674129d86897cdc65d24bf765efc0ec9c297",
+    "commitName": "Mostrar el precio total con el valor del impuesto según el precio neto y el porcentaje de CA",
+    "commitTimestamp": 1773035337994,
+    "testId": 3
+  },
+  {
+    "commitId": "5f7baf4c5a70caf5b961066fa7779bc8785daec1",
+    "commitName": "Mostrar el precio total con el valor del impuesto según el precio neto y el porcentaje de AL",
+    "commitTimestamp": 1773035449102,
+    "testId": 4
+  },
+  {
+    "commitId": "b5582cfcb11385daa7d303fc8f1624b46999145f",
+    "commitName": "Mostrar el precio total con el valor del impuesto según el precio neto y el porcentaje de UT",
+    "commitTimestamp": 1773035504805,
+    "testId": 5
+  },
+  {
+    "commitId": "75a0e1b59506465ffcc826f354ba8a05a3789e1d",
+    "commitName": "Mostrar el precio total con el valor del impuesto según el precio neto y el porcentaje de NV",
+    "commitTimestamp": 1773035555394,
+    "testId": 6
+  },
+  {
+    "commitId": "3efc10f879b80f5ce3cb8e7684b1ca992b488fbd",
+    "commitName": "Mostrar el precio total con el valor del impuesto según el precio neto y el porcentaje de TX",
+    "commitTimestamp": 1773035595249,
+    "testId": 7
+  },
+  {
+    "numPassedTests": 17,
+    "failedTests": 0,
+    "numTotalTests": 17,
+    "timestamp": 1773035739829,
+    "success": true,
+    "testId": 8
+  },
+  {
+    "numPassedTests": 23,
+    "failedTests": 0,
+    "numTotalTests": 23,
+    "timestamp": 1773065781393,
+    "success": true,
+    "testId": 8
+  },
+  {
+    "numPassedTests": 23,
+    "failedTests": 6,
+    "numTotalTests": 29,
+    "timestamp": 1773065837152,
+    "success": false,
+    "testId": 8
+  },
+  {
+    "numPassedTests": 29,
+    "failedTests": 0,
+    "numTotalTests": 29,
+    "timestamp": 1773065954080,
+    "success": true,
+    "testId": 8
+  },
+  {
+    "numPassedTests": 35,
+    "failedTests": 1,
+    "numTotalTests": 36,
+    "timestamp": 1773066233794,
+    "success": false,
+    "testId": 8
+  },
+  {
+    "numPassedTests": 35,
+    "failedTests": 0,
+    "numTotalTests": 35,
+    "timestamp": 1773066327314,
+    "success": true,
+    "testId": 8
+  },
+  {
+    "commitId": "03ccd2f281b15a88a9a3d94aedd596f325b60ceb",
+    "commitName": "feat: agregar presenter",
+    "commitTimestamp": 1773069175666,
+    "testId": 8
+  },
+  {
+    "numPassedTests": 17,
+    "failedTests": 1,
+    "numTotalTests": 18,
+    "timestamp": 1773069555800,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 17,
+    "failedTests": 1,
+    "numTotalTests": 18,
+    "timestamp": 1773069662876,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 18,
+    "failedTests": 0,
+    "numTotalTests": 18,
+    "timestamp": 1773069712246,
+    "success": true,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 18,
+    "failedTests": 0,
+    "numTotalTests": 18,
+    "timestamp": 1773069794860,
+    "success": true,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 18,
+    "failedTests": 0,
+    "numTotalTests": 18,
+    "timestamp": 1773070504528,
+    "success": true,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 18,
+    "failedTests": 0,
+    "numTotalTests": 18,
+    "timestamp": 1773071239950,
+    "success": true,
+    "testId": 9
+  },
+  {
+    "commitId": "6b2aae225ff2d696eeb019ca29232d7a539544cc",
+    "commitName": "feat: Mostrar el precio total con el Porcentaje de descuento que corresponde a 1000",
+    "commitTimestamp": 1773071521956,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 18,
+    "failedTests": 1,
+    "numTotalTests": 19,
+    "timestamp": 1773071698513,
+    "success": false,
+    "testId": 10
+  },
+  {
+    "numPassedTests": 19,
+    "failedTests": 0,
+    "numTotalTests": 19,
+    "timestamp": 1773071777101,
+    "success": true,
+    "testId": 10
+  },
+  {
+    "numPassedTests": 19,
+    "failedTests": 1,
+    "numTotalTests": 20,
+    "timestamp": 1773072280975,
+    "success": false,
+    "testId": 10
+  },
+  {
+    "numPassedTests": 19,
+    "failedTests": 1,
+    "numTotalTests": 20,
+    "timestamp": 1773072403076,
+    "success": false,
+    "testId": 10
+  },
+  {
+    "numPassedTests": 20,
+    "failedTests": 0,
+    "numTotalTests": 20,
+    "timestamp": 1773072458885,
+    "success": true,
+    "testId": 10
+  },
+  {
+    "commitId": "45b5d758aaa88375045f34b32b17df763c00f88c",
+    "commitName": "feat: Mostrar el precio total con el Porcentaje de descuento que corresponde a 3000",
+    "commitTimestamp": 1773072570706,
+    "testId": 10
+  },
+  {
+    "numPassedTests": 21,
+    "failedTests": 0,
+    "numTotalTests": 21,
+    "timestamp": 1773072694224,
+    "success": true,
+    "testId": 11
+  },
+  {
+    "commitId": "4d8b991dc52ca194973f2f2b8ae817df24fa9f93",
+    "commitName": "feat: Mostrar el precio total con el Porcentaje de descuento que corresponde a 7000",
+    "commitTimestamp": 1773072732009,
+    "testId": 11
+  },
+  {
+    "numPassedTests": 21,
+    "failedTests": 0,
+    "numTotalTests": 21,
+    "timestamp": 1773072842919,
+    "success": true,
+    "testId": 12
+  },
+  {
+    "commitId": "4b6ae5dbb10e07fb372613a7746b3b2946737033",
+    "commitName": "feat: Mostrar el precio total con el Porcentaje de descuento que corresponde a 10000",
+    "commitTimestamp": 1773073028840,
+    "testId": 12
+  },
+  {
+    "numPassedTests": 23,
+    "failedTests": 0,
+    "numTotalTests": 23,
+    "timestamp": 1773073155532,
+    "success": true,
+    "testId": 13
+  },
+  {
+    "commitId": "bc69709876743abbb18c338b04d92fdd361acf1c",
+    "commitName": "feat: Mostrar el precio total con el Porcentaje de descuento que corresponde a 30000",
+    "commitTimestamp": 1773073238372,
+    "testId": 13
+  },
+  {
+    "commitId": "638a556627ced343c21a4440cd6ec4a9ead3c7ce",
+    "commitName": "feat: selector en lista de estados",
+    "commitTimestamp": 1773103139599,
+    "testId": 14
+  },
+  {
+    "commitId": "ab9e386bcc851026dd81f75d5ca1c053e6fadf86",
+    "commitName": "style: mejora de lista de estados",
+    "commitTimestamp": 1773103377005,
+    "testId": 15
+  },
+  {
+    "numPassedTests": 23,
+    "failedTests": 1,
+    "numTotalTests": 24,
+    "timestamp": 1773103791617,
+    "success": false,
+    "testId": 16
+  },
+  {
+    "numPassedTests": 24,
+    "failedTests": 0,
+    "numTotalTests": 24,
+    "timestamp": 1773104269203,
+    "success": true,
+    "testId": 16
+  },
+  {
+    "commitId": "5eb3ed70d85368d50c6d0e35d75e11b96cf5fa65",
+    "commitName": "feat: Mostrar impuesto para bebidas alcoholicas",
+    "commitTimestamp": 1773104650233,
+    "testId": 16
+  },
+  {
+    "numPassedTests": 24,
+    "failedTests": 1,
+    "numTotalTests": 25,
+    "timestamp": 1773104716653,
+    "success": false,
+    "testId": 17
+  },
+  {
+    "numPassedTests": 25,
+    "failedTests": 0,
+    "numTotalTests": 25,
+    "timestamp": 1773104871323,
+    "success": true,
+    "testId": 17
+  },
+  {
+    "commitId": "bac12394c21700c9c573ccff0538be91361ca478",
+    "commitName": "feat: Mostrar impuesto para alimentos",
+    "commitTimestamp": 1773104892911,
+    "testId": 17
+  },
+  {
+    "numPassedTests": 26,
+    "failedTests": 0,
+    "numTotalTests": 26,
+    "timestamp": 1773104931130,
+    "success": true,
+    "testId": 18
+  },
+  {
+    "commitId": "2dc909a8017ee9c97c0e0bff778b2711ca41ab84",
+    "commitName": "feat: Mostrar impuesto para material de escritorio",
+    "commitTimestamp": 1773104978614,
+    "testId": 18
+  },
+  {
+    "numPassedTests": 27,
+    "failedTests": 0,
+    "numTotalTests": 27,
+    "timestamp": 1773105019076,
+    "success": true,
+    "testId": 19
+  },
+  {
+    "commitId": "fa1fca437991b5f00e1bcdb9a229767bac178eaf",
+    "commitName": "feat: Mostrar impuesto para muebles",
+    "commitTimestamp": 1773105052105,
+    "testId": 19
+  },
+  {
+    "numPassedTests": 28,
+    "failedTests": 0,
+    "numTotalTests": 28,
+    "timestamp": 1773105095517,
+    "success": true,
+    "testId": 20
+  },
+  {
+    "commitId": "2562fb6387bc3a1b96fa82394684a88db421d80a",
+    "commitName": "feat: Mostrar impuesto para electronicos",
+    "commitTimestamp": 1773105124306,
+    "testId": 20
+  },
+  {
+    "numPassedTests": 29,
+    "failedTests": 0,
+    "numTotalTests": 29,
+    "timestamp": 1773105178304,
+    "success": true,
+    "testId": 21
+  },
+  {
+    "commitId": "fad83fce846cbadf7d9cd4996678e59500694d3b",
+    "commitName": "feat: Mostrar impuesto para vestimenta",
+    "commitTimestamp": 1773105200369,
+    "testId": 21
+  },
+  {
+    "numPassedTests": 30,
+    "failedTests": 0,
+    "numTotalTests": 30,
+    "timestamp": 1773105253304,
+    "success": true,
+    "testId": 22
+  },
+  {
+    "commitId": "181f1f9f65d3b017f1cffd1881dfb666eb8c36e3",
+    "commitName": "feat: Mostrar impuesto para varios",
+    "commitTimestamp": 1773105276028,
+    "testId": 22
+  },
+  {
+    "numPassedTests": 30,
+    "failedTests": 1,
+    "numTotalTests": 31,
+    "timestamp": 1773105713777,
+    "success": false,
+    "testId": 23
+  },
+  {
+    "numPassedTests": 31,
+    "failedTests": 0,
+    "numTotalTests": 31,
+    "timestamp": 1773105749635,
+    "success": true,
+    "testId": 23
+  },
+  {
+    "commitId": "13df9927c6ba57b4ca7f7b0c09d009dc55fb0756",
+    "commitName": "feat: Mostrar costo de envio 0-10",
+    "commitTimestamp": 1773105822036,
+    "testId": 23
+  },
+  {
+    "numPassedTests": 32,
+    "failedTests": 0,
+    "numTotalTests": 32,
+    "timestamp": 1773105875413,
+    "success": true,
+    "testId": 24
+  },
+  {
+    "commitId": "42be52e0e03487fa06dac28b947c4cbc9ab76b48",
+    "commitName": "feat: Mostrar costo de envio 11-20",
+    "commitTimestamp": 1773105956270,
+    "testId": 24
+  },
+  {
+    "numPassedTests": 33,
+    "failedTests": 0,
+    "numTotalTests": 33,
+    "timestamp": 1773106001840,
+    "success": true,
+    "testId": 25
+  },
+  {
+    "commitId": "09219f188aee150f97c3207f497ee5c837ac0bb6",
+    "commitName": "feat: Mostrar costo de envio 21-40",
+    "commitTimestamp": 1773106036342,
+    "testId": 25
+  },
+  {
+    "numPassedTests": 34,
+    "failedTests": 0,
+    "numTotalTests": 34,
+    "timestamp": 1773106084485,
+    "success": true,
+    "testId": 26
+  },
+  {
+    "commitId": "69439548b92383d7d05b29439f9b6d88ea6a19e7",
+    "commitName": "feat: Mostrar costo de envio 41-80",
+    "commitTimestamp": 1773106110122,
+    "testId": 26
+  },
+  {
+    "numPassedTests": 35,
+    "failedTests": 0,
+    "numTotalTests": 35,
+    "timestamp": 1773106154040,
+    "success": true,
+    "testId": 27
+  },
+  {
+    "commitId": "01496cd59a196f7abac51f50b398420fa7921d87",
+    "commitName": "feat: Mostrar costo de envio 81-100",
+    "commitTimestamp": 1773106175301,
+    "testId": 27
+  },
+  {
+    "numPassedTests": 36,
+    "failedTests": 0,
+    "numTotalTests": 36,
+    "timestamp": 1773106204521,
+    "success": true,
+    "testId": 28
+  },
+  {
+    "commitId": "bc4b1190e9841d6fb7ae1eb4ce37f3183da0f586",
+    "commitName": "feat: Mostrar costo de envio 101-200",
+    "commitTimestamp": 1773106222102,
+    "testId": 28
+  },
+  {
+    "numPassedTests": 37,
+    "failedTests": 0,
+    "numTotalTests": 37,
+    "timestamp": 1773106249302,
+    "success": true,
+    "testId": 29
+  },
+  {
+    "commitId": "6f7dd0dc65b2ce705b040db74a489a605c2b0ade",
+    "commitName": "feat: Mostrar costo de envio >200",
+    "commitTimestamp": 1773106274392,
+    "testId": 29
+  },
+  {
+    "commitId": "436de4c9f99b5d7061d3fe007c870a2eb2372800",
+    "commitName": "feat: Mostrar funcion impuesto por categoria",
+    "commitTimestamp": 1773116063655,
+    "testId": 30
+  },
+  {
+    "commitId": "7cd29c4df451861151524480e49b6400387811c5",
+    "commitName": "feat: Mostrar funcion costo de envio",
+    "commitTimestamp": 1773121132916,
+    "testId": 31
+  },
+  {
+    "commitId": "df28d2524a8d5fc819b7ce08a89f4a661bc68388",
+    "commitName": "refac: ventasPresenter",
+    "commitTimestamp": 1773121362471,
+    "testId": 32
+  },
+  {
+    "numPassedTests": 30,
+    "failedTests": 7,
+    "numTotalTests": 37,
+    "timestamp": 1773121819711,
+    "success": false,
+    "testId": 33
+  },
+  {
+    "numPassedTests": 30,
+    "failedTests": 7,
+    "numTotalTests": 37,
+    "timestamp": 1773121946984,
+    "success": false,
+    "testId": 33
+  },
+  {
+    "numPassedTests": 32,
+    "failedTests": 6,
+    "numTotalTests": 38,
+    "timestamp": 1773121967740,
+    "success": false,
+    "testId": 33
+  },
+  {
+    "numPassedTests": 37,
+    "failedTests": 1,
+    "numTotalTests": 38,
+    "timestamp": 1773122036272,
+    "success": false,
+    "testId": 33
+  },
+  {
+    "numPassedTests": 38,
+    "failedTests": 0,
+    "numTotalTests": 38,
+    "timestamp": 1773122102472,
+    "success": true,
+    "testId": 33
+  },
+  {
+    "commitId": "12d14dca44f9b8eb4e4bd94e2fcc34ff04c697d1",
+    "commitName": "feat: mostrar descuento por cliente normal",
+    "commitTimestamp": 1773122444597,
+    "testId": 33
+  },
+  {
+    "numPassedTests": 39,
+    "failedTests": 0,
+    "numTotalTests": 39,
+    "timestamp": 1773122539966,
+    "success": true,
+    "testId": 34
+  },
+  {
+    "commitId": "64f16aacf3bfa41200cd055eab3db7d8ade43cfc",
+    "commitName": "feat: mostrar descuento por cliente recurrente",
+    "commitTimestamp": 1773122560915,
+    "testId": 34
+  },
+  {
+    "numPassedTests": 40,
+    "failedTests": 0,
+    "numTotalTests": 40,
+    "timestamp": 1773122646453,
+    "success": true,
+    "testId": 35
+  },
+  {
+    "commitId": "3067abe437a81b769e014464888bf40fb35e0ac3",
+    "commitName": "feat: mostrar descuento por cliente antiguo recurrente",
+    "commitTimestamp": 1773122673765,
+    "testId": 35
+  },
+  {
+    "numPassedTests": 41,
+    "failedTests": 0,
+    "numTotalTests": 41,
+    "timestamp": 1773122728526,
+    "success": true,
+    "testId": 36
+  },
+  {
+    "commitId": "8f9bdb40d76f65b8ac06ab589eadbeb19fa93fde",
+    "commitName": "feat: mostrar descuento por cliente especial",
+    "commitTimestamp": 1773122753067,
+    "testId": 36
+  },
+  {
+    "commitId": "26054c57f59b803ae5b76d71da0164efaa01edd6",
+    "commitName": "feat: mostrar descuentos por tipo de cliente",
+    "commitTimestamp": 1773123820049,
+    "testId": 37
+  },
+  {
+    "numPassedTests": 41,
+    "failedTests": 1,
+    "numTotalTests": 42,
+    "timestamp": 1773124365164,
+    "success": false,
+    "testId": 38
+  },
+  {
+    "numPassedTests": 42,
+    "failedTests": 0,
+    "numTotalTests": 42,
+    "timestamp": 1773124479473,
+    "success": true,
+    "testId": 38
+  },
+  {
+    "numPassedTests": 43,
+    "failedTests": 0,
+    "numTotalTests": 43,
+    "timestamp": 1773124939588,
+    "success": true,
+    "testId": 38
+  },
+  {
+    "commitId": "0afc4d558338c101c29e3f63fdd8684ef6df2588",
+    "commitName": "feat: mostrar descuentos especial cliente especial",
+    "commitTimestamp": 1773124982211,
+    "testId": 38
+  },
+  {
+    "numPassedTests": 45,
+    "failedTests": 0,
+    "numTotalTests": 45,
+    "timestamp": 1773125038548,
+    "success": true,
+    "testId": 39
+  },
+  {
+    "numPassedTests": 45,
+    "failedTests": 0,
+    "numTotalTests": 45,
+    "timestamp": 1773125312712,
+    "success": true,
+    "testId": 39
+  },
+  {
+    "commitId": "2977c25cbde113e6f93226410a30673d80e9ca72",
+    "commitName": "fix: arreglar el evento de boton final",
+    "commitTimestamp": 1773127254036,
+    "testId": 39
+  },
+  {
+    "commitId": "736d541b82bf48278561f376d057908f713f6935",
+    "commitName": "refac: funcion Procesar venta completa",
+    "commitTimestamp": 1773127394492,
+    "testId": 40
+  },
+  {
+    "commitId": "e4f72f26c9b3b295bf5135741743b500d467e4d6",
+    "commitName": "refac: evento boton final",
+    "commitTimestamp": 1773127526816,
+    "testId": 41
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "style: boton limpiar y mostrar datos",
+    "commitTimestamp": 1773128108339,
+    "testId": 42
+  }
+]
